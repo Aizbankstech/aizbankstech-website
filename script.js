@@ -29,12 +29,13 @@ var icons = {
   server: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
   help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="12" r="10"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
   plug: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
-  shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>'
+  shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>'
 };
 
 // ============================================================
 // PART 1: The services list
-// The six development roles come first, then the other services.
+// The development roles and web services come first, then the other services.
 // t = title, c = category, i = icon, d = description
 // ============================================================
 var services = [
@@ -44,6 +45,8 @@ var services = [
   { t: "Database Administrator", c: "dev", i: "db", d: "Databases set up, organised, secured and backed up - so your business data is safe and easy to find." },
   { t: "Cloud Systems Administrator", c: "dev", i: "cloud", d: "Cloud accounts, hosting and systems looked after - set up right, kept secure and kept running." },
   { t: "Full-Stack Developer", c: "dev", i: "layers", d: "The complete package: front-end, back-end and database together in one working product." },
+  { t: "Website Development", c: "dev", i: "globe", d: "Business websites designed and built for you - fast, modern and easy for your customers to use on any device." },
+  { t: "Web Applications", c: "dev", i: "layers", d: "Web apps that run in the browser - booking systems, dashboards and custom tools built for your business." },
   { t: "CCTV Security Cameras & Installation", c: "security", i: "cam", d: "Hikvision, Avigilon and Uniview cameras supplied and professionally installed for homes and businesses." },
   { t: "CCTV Kits", c: "security", i: "box", d: "Complete camera kits - 4, 8 and 16 channel, ColorVu and regular - cameras, recorder and everything in the box." },
   { t: "Cameras & Accessories", c: "security", i: "eye", d: "Replacement cameras, brackets, junction boxes, cable and accessories for existing systems." },
