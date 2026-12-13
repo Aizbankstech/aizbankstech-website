@@ -107,7 +107,7 @@ for (var sb = 0; sb < svcButtons.length; sb++) {
 // Every product below is copied from the Aizbankstech Shopify
 // store: the same name, the same price and the same picture
 // as the product's own store page.
-// sec = which of the store's 8 sections the product sits in,
+// sec = which section the product sits in,
 // co = the company (SBU) inside Security Systems - only the
 //      CCTV products have one,
 // grp = the group heading inside that section (or company),
@@ -118,16 +118,15 @@ for (var sb = 0; sb < svcButtons.length; sb++) {
 // note = an extra line shown under the description
 // ============================================================
 
-// The store's 8 sections, in the store's home page order
+// The website sections, in home page order (Working Tools hidden until stocked)
 var sections = [
   { id: "security", short: "Security Systems", title: "1 · Security Systems — CCTV Cameras & NVRs", blurb: "The parent section for CCTV. Inside it, each company is its own SBU — Hikvision, Avigilon, Dahua, Blink, Ring and Uniview — and every product sits inside its company, grouped by type. Tap a company below to jump straight to its products." },
   { id: "phones", short: "Phones & Accessories", title: "2 · Phones & Accessories", blurb: "Cases and tempered glass screen protectors for iPhone and Samsung Galaxy phones." },
   { id: "computers", short: "Computers & Accessories", title: "3 · Computers & Accessories", blurb: "USB flash drives and cables for your computer setup." },
   { id: "network", short: "Network Accessories", title: "4 · Network Accessories", blurb: "Cabling and Wi-Fi adapters for home and office networks." },
-  { id: "tools", short: "Working Tools", title: "5 · Working Tools", blurb: "Installer tools — crimpers, testers and connectors." },
-  { id: "gadgets", short: "Home Tech Gadgets", title: "6 · Home Tech Gadgets", blurb: "Smart speakers, streaming, earbuds and trackers for around the home." },
-  { id: "recommended", short: "Recommended Tech", title: "7 · Recommended Tech", blurb: "Chargers and cables we use ourselves and recommend." },
-  { id: "ebooks", short: "Digital Ebooks", title: "8 · Digital Ebooks", blurb: "" }
+  { id: "gadgets", short: "Home Tech Gadgets", title: "5 · Home Tech Gadgets", blurb: "Smart speakers, streaming, earbuds and trackers for around the home." },
+  { id: "recommended", short: "Recommended Tech", title: "6 · Recommended Tech", blurb: "Chargers and cables we use ourselves and recommend." },
+  { id: "ebooks", short: "Digital Ebooks", title: "7 · Digital Ebooks", blurb: "" }
 ];
 
 // Find a section's short name from its id

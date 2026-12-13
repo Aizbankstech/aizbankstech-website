@@ -300,3 +300,16 @@
   footer.site nav{display:flex; flex-wrap:wrap; gap:6px 18px}
   footer.site nav a{display:inline-flex; align-items:center; min-height:36px; color:#111111}
   .fineprint{margin-top:26px; padding-top:18px; border-top:1px solid var(--line); font-size:.88rem; display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between}
+
+  /* ---------- Tech strip under hero + section tile pictures (13 Dec 2026) ---------- */
+  .tech-strip{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:36px}
+  @media (max-width:900px){ .tech-strip{grid-template-columns:1fr} }
+  .tech-card{border:1px solid var(--line); border-radius:4px; overflow:hidden; background:#ffffff; text-decoration:none; color:var(--ink); display:block}
+  .tech-card img{width:100%; aspect-ratio:16/9; object-fit:cover}
+  .tech-card span{display:block; padding:14px 16px}
+  .tech-card b{font-family:"Sora",sans-serif; display:block; font-size:1.05rem}
+  .tech-card small{color:var(--muted); font-size:.92rem}
+  .tech-card:hover{border-color:#999999; text-decoration:none}
+  .sbu{padding:0; overflow:hidden}
+  .sbu>img{width:100%; aspect-ratio:16/9; object-fit:cover; border-bottom:1px solid var(--line)}
+  .sbu-body{display:block; padding:20px 22px 22px}
