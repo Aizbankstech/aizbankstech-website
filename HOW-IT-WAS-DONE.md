@@ -76,7 +76,7 @@ Security Systems is organized by company: open the parent folder (Security Syste
 When you make an edit in VS Code, tell me what you changed and I will make the same change on the site.
 
 ## About page update — 5 Dec 2026
-- The About section now matches the Shopify About page: "Our Story" (Surrey, BC, run by Aifuwa Isaac; serving BC - Vancouver - Surrey - Burnaby and all of Canada), the video in the middle, "Aizbankstech Security Systems", and "More Videos Coming Soon".
+- The About section now matches the Shopify About page: "Our Story" (BC, run by Aifuwa Isaac; serving BC - Vancouver - Burnaby and all of Canada), the video in the middle, "Aizbankstech Security Systems", and "More Videos Coming Soon".
 - The video is NOT uploaded here: the middle of the About page shows a thumbnail picture (images/video-thumbnail.jpg, with a play button drawn on it). The whole picture links to the Facebook Reel https://facebook.com/reel/3745684848929334/ (opens in a new tab). Tap it to watch the full video on Facebook.
 - To add a new video later: make a thumbnail the same way, put it in images/, and copy the video block in the About section, changing the picture and the Facebook link.
 
