@@ -1,12 +1,15 @@
 /* ============================================================
    Aizbankstech - style.css
-   Every colour, layout and design rule for the website
+   Fonts: Sora for headings, Inter for body text (Google Fonts,
+   linked in index.html). Soft teal/blue/amber tints replace plain
+   white section backgrounds. Every colour, layout and design rule
    lives in this one file. index.html links to it in the head.
    ============================================================ */
 
 :root{
-    --bg:#f4f7f5; --surface:#ffffff; --surface-2:#eaf1ee;
-    --ink:#122a3d; --muted:#4c6070; --line:#d7e2dc;
+    --bg:#e9f3ee; --surface:#fdfefd; --surface-2:#d9ece3;
+    --tint-blue:#e2edf8; --tint-amber:#fbf0da; --tint-rose:#fbe9ef;
+    --ink:#122a3d; --muted:#4c6070; --line:#c3d8cd;
     --navy:#0b2a4a; --navy-2:#0e355c; --teal:#0e7c6b; --teal-bright:#12a594;
     --amber:#e9a23b; --amber-ink:#7a4d00;
     --card-dark:#0d2f47; --radius:14px;
@@ -14,7 +17,8 @@
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#071623; --surface:#0c2438; --surface-2:#0a1e30;
+      --bg:#071623; --surface:#0c2438; --surface-2:#0a2a2e;
+      --tint-blue:#0a2438; --tint-amber:#2a2110; --tint-rose:#2a1620;
       --ink:#eaf4f1; --muted:#a9bfc9; --line:#1d3d55;
       --navy:#081f38; --navy-2:#0b2a4a; --teal:#17a78d; --teal-bright:#2bc4ab;
       --amber:#f0b95a; --amber-ink:#ffd98f;
@@ -25,8 +29,8 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important; transition:none!important} }
-  body{margin:0; font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; font-size:17px}
-  h1,h2,h3,h4{font-family:"Outfit",system-ui,sans-serif; line-height:1.15; margin:0; letter-spacing:-.01em}
+  body{margin:0; font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; background:linear-gradient(180deg,#e6f2ec 0%,#eef4f1 40%,#e7eff6 100%); color:var(--ink); line-height:1.65; font-size:17px}
+  h1,h2,h3,h4{font-family:"Sora",system-ui,sans-serif; line-height:1.12; margin:0; letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--teal)}
   img{max-width:100%; display:block}
@@ -35,16 +39,16 @@
   .wrap{max-width:1160px; margin:0 auto; padding:0 20px}
   section{padding:64px 0}
   .section-head{max-width:720px; margin-bottom:32px}
-  .section-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem); font-weight:800; margin-bottom:10px}
+  .section-head h2{font-size:clamp(1.85rem,3.6vw,2.6rem); font-weight:800; margin-bottom:10px; color:var(--navy)}
   .section-head p{color:var(--muted); font-size:1.05rem}
-  .tag{display:inline-block; font-family:"Outfit",sans-serif; font-weight:700; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); margin-bottom:12px}
+  .tag{display:inline-block; font-family:"Sora",sans-serif; font-weight:700; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); background:rgba(18,165,148,.14); border:1px solid rgba(18,165,148,.35); padding:5px 12px; border-radius:999px; margin-bottom:14px}
 
   /* ---------- Header / nav ---------- */
-  header.site{position:sticky; top:0; z-index:50; background:var(--navy); color:#fff; box-shadow:0 2px 14px rgba(0,0,0,.25)}
+  header.site{position:sticky; top:0; z-index:50; background:linear-gradient(90deg,#07263f 0%,var(--navy) 55%,#0b4f4a 100%); color:#fff; box-shadow:0 2px 14px rgba(0,0,0,.25)}
   .nav{display:flex; align-items:center; gap:18px; min-height:64px}
-  .brand{font-family:"Outfit",sans-serif; font-weight:800; font-size:1.3rem; color:#fff; text-decoration:none; letter-spacing:-.01em; white-space:nowrap}
+  .brand{font-family:"Sora",sans-serif; font-weight:800; font-size:1.3rem; color:#fff; text-decoration:none; letter-spacing:-.01em; white-space:nowrap}
   .brand span{color:var(--teal-bright)}
-  .brand small{display:block; font-family:"Public Sans",sans-serif; font-weight:500; font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; color:#9fc3d8; line-height:1.2}
+  .brand small{display:block; font-family:"Inter",sans-serif; font-weight:500; font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; color:#9fc3d8; line-height:1.2}
   .nav-links{display:flex; gap:4px; margin-left:auto; align-items:center}
   .nav-links a{color:#dcecf5; text-decoration:none; font-weight:600; font-size:.95rem; padding:10px 12px; border-radius:8px; display:inline-flex; align-items:center}
   .nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.12); color:#fff}
@@ -61,15 +65,15 @@
   }
 
   /* ---------- Hero ---------- */
-  .hero{background:var(--navy); color:#fff; padding:56px 0 0; overflow:hidden}
+  .hero{background:linear-gradient(135deg,#06263f 0%,#0b3b5c 48%,#0e7c6b 115%); color:#fff; padding:56px 0 0; overflow:hidden}
   .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center}
   @media (max-width:900px){ .hero-grid{grid-template-columns:1fr} }
-  .hero h1{font-size:clamp(2rem,4.6vw,3.2rem); font-weight:800; margin-bottom:16px}
+  .hero h1{font-size:clamp(2.3rem,5vw,3.6rem); font-weight:800; margin-bottom:16px}
   .hero h1 em{font-style:normal; color:var(--teal-bright)}
   .hero .lede{color:#c6dae8; font-size:1.12rem; max-width:34rem; margin-bottom:26px}
   .hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:28px}
-  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:700; padding:12px 22px; border-radius:10px; border:1px solid transparent; cursor:pointer; font-size:1rem}
-  .btn-teal{background:var(--teal); color:#fff}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:700; padding:12px 22px; border-radius:12px; border:1px solid transparent; cursor:pointer; font-size:1rem}
+  .btn-teal{background:linear-gradient(135deg,var(--teal-bright),var(--teal)); color:#fff; box-shadow:0 8px 20px rgba(14,124,107,.35)}
   .btn-teal:hover{background:var(--teal-bright)}
   .btn-ghost{background:transparent; color:#fff; border-color:rgba(255,255,255,.45)}
   .btn-ghost:hover{background:rgba(255,255,255,.1)}
@@ -86,7 +90,7 @@
   .filter-btn{border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:999px; padding:9px 18px; font-weight:700; font-size:.92rem; cursor:pointer}
   .filter-btn[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
   .svc-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(255px,1fr)); gap:16px}
-  .svc{background:var(--card-dark); color:#eaf4f1; border-radius:var(--radius); padding:22px; display:flex; flex-direction:column; gap:8px}
+  .svc{background:linear-gradient(160deg,#0e3a56,var(--card-dark) 60%,#0b4f4a); color:#eaf4f1; border-radius:var(--radius); padding:22px; display:flex; flex-direction:column; gap:8px}
   .svc .ic{width:46px; height:46px; border-radius:11px; background:rgba(43,196,171,.16); display:grid; place-items:center; color:var(--teal-bright)}
   .svc .ic svg{width:24px; height:24px}
   .svc h3{font-size:1.08rem; font-weight:700; color:#fff}
@@ -110,20 +114,20 @@
 
   /* ---------- Product catalogue ---------- */
   .prod-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(258px,1fr)); gap:18px}
-  .prod{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow)}
+  .prod{background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--teal-bright); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow)}
   .prod[hidden]{display:none}
-  .prod .imgwrap{background:#fff; height:196px; display:grid; place-items:center; border-bottom:1px solid var(--line); overflow:hidden}
+  .prod .imgwrap{background:#eef5f1; height:196px; display:grid; place-items:center; border-bottom:1px solid var(--line); overflow:hidden}
   .prod .imgwrap img{width:100%; height:100%; object-fit:contain; padding:14px}
   .prod .imgwrap.noimg{background:var(--surface-2); color:var(--teal)}
   .prod .imgwrap.noimg svg{width:56px; height:56px}
   .prod .body{padding:18px 20px 20px; display:flex; flex-direction:column; gap:7px; flex:1}
-  .prod .cat{font-family:"Outfit",sans-serif; font-weight:700; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--teal)}
+  .prod .cat{font-family:"Sora",sans-serif; font-weight:700; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--teal)}
   .prod h3{font-size:1.05rem; font-weight:700}
   .prod .spec{font-weight:700; font-size:.9rem; color:var(--ink)}
   .prod .d{color:var(--muted); font-size:.92rem; flex:1}
   .prod .buy{margin-top:10px; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
-  .prod .price{font-family:"Outfit",sans-serif; font-weight:800; font-size:1.25rem}
-  .prod .price small{display:block; font-family:"Public Sans",sans-serif; font-weight:600; font-size:.72rem; color:var(--muted)}
+  .prod .price{font-family:"Sora",sans-serif; font-weight:800; font-size:1.3rem; color:var(--navy)}
+  .prod .price small{display:block; font-family:"Inter",sans-serif; font-weight:600; font-size:.72rem; color:var(--muted)}
   .prod-count{color:var(--muted); font-size:.92rem; margin-top:14px}
   .prod .note{font-size:.85rem; font-weight:700; color:var(--amber-ink)}
 
@@ -131,26 +135,33 @@
   .cat-block{margin-top:48px; scroll-margin-top:84px}
   .cat-block:first-child{margin-top:6px}
   .cat-head{display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 14px; border-bottom:2px solid var(--line); padding-bottom:10px; margin-bottom:6px}
-  .cat-head h3{font-size:1.45rem; font-weight:800}
-  .cat-count{font-family:"Outfit",sans-serif; font-weight:700; font-size:.82rem; color:var(--teal)}
+  .cat-head h3{font-size:1.5rem; font-weight:800; color:var(--navy)}
+  .cat-count{font-family:"Sora",sans-serif; font-weight:700; font-size:.82rem; color:var(--teal)}
   .cat-blurb{color:var(--muted); font-size:.97rem; max-width:720px; margin-bottom:8px}
-  .grp-title{font-family:"Outfit",sans-serif; font-size:1.08rem; font-weight:700; margin:26px 0 14px; color:var(--ink)}
+  .grp-title{font-family:"Sora",sans-serif; font-size:1.08rem; font-weight:700; margin:26px 0 14px; color:var(--ink)}
   .coming-soon{background:var(--surface); border:1px dashed var(--line); border-radius:var(--radius); padding:26px; color:var(--muted); font-size:.97rem}
-  .coming-soon b{font-family:"Outfit",sans-serif; color:var(--ink); display:block; font-size:1.05rem; margin-bottom:4px}
+  .coming-soon b{font-family:"Sora",sans-serif; color:var(--ink); display:block; font-size:1.05rem; margin-bottom:4px}
 
   /* ---------- Companies (SBUs) inside Security Systems ---------- */
   .co-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:16px; margin:20px 0 4px}
-  .co-tile{background:var(--card-dark); color:#eaf4f1; border-radius:var(--radius); padding:22px; text-decoration:none; display:block}
+  .co-tile{background:linear-gradient(160deg,#0e3a56,var(--card-dark) 60%,#0b4f4a); color:#eaf4f1; border-radius:var(--radius); padding:22px; text-decoration:none; display:block}
   .co-tile h4{color:#fff; font-size:1.2rem; margin-bottom:4px}
   .co-tile p{font-size:.92rem; color:#b9cfda}
   .co-tile .go{margin-top:14px; font-weight:700; font-size:.9rem; display:inline-block; background:rgba(255,255,255,.14); color:#fff; padding:7px 13px; border-radius:999px}
   .co-block{margin-top:44px; scroll-margin-top:84px}
   .co-head{display:flex; align-items:baseline; flex-wrap:wrap; gap:8px 14px; border-bottom:2px solid var(--teal); padding-bottom:8px; margin-bottom:6px}
-  .co-head h4{font-size:1.3rem; font-weight:800}
+  .co-head h4{font-size:1.35rem; font-weight:800; color:var(--navy)}
   .order-steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:36px}
   .order-step{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px}
-  .order-step b{font-family:"Outfit",sans-serif; display:block; margin-bottom:4px}
+  .order-step b{font-family:"Sora",sans-serif; display:block; margin-bottom:4px}
   .order-step p{color:var(--muted); font-size:.93rem}
+
+  /* ---------- Tinted sections: soft colour bands instead of plain white ---------- */
+  #calculator{background:var(--tint-blue)}
+  #services{background:linear-gradient(180deg,var(--surface-2),var(--bg))}
+  #team{background:var(--tint-amber)}
+  #wiki{background:var(--tint-blue)}
+  #faq{background:linear-gradient(180deg,var(--bg),var(--surface-2))}
 
   /* ---------- Quote calculator ---------- */
   .calc-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:28px; align-items:start}
@@ -168,22 +179,22 @@
   .calc-line span:last-child{font-weight:700; white-space:nowrap}
   .calc-empty{color:#9fc3d8; font-size:.95rem; padding:6px 0 10px}
   .calc-total{display:flex; justify-content:space-between; align-items:baseline; gap:14px; margin-top:16px}
-  .calc-total .t{font-family:"Outfit",sans-serif; font-weight:800; font-size:1.9rem; color:var(--amber)}
+  .calc-total .t{font-family:"Sora",sans-serif; font-weight:800; font-size:1.9rem; color:var(--amber)}
   .calc-warn{display:none; margin-top:14px; background:rgba(233,162,59,.16); border:1px solid var(--amber); color:#ffd98f; border-radius:10px; padding:11px 14px; font-size:.9rem; font-weight:600}
   @media (prefers-color-scheme: light){ .calc-warn{color:#7a4d00} }
   .calc-note{color:#9fc3d8; font-size:.87rem; margin-top:14px}
 
   /* ---------- Ebooks ---------- */
-  .ebooks-sec{background:var(--surface); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .ebooks-sec{background:var(--tint-rose); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
   .book-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(215px,1fr)); gap:18px}
   .book{display:flex; flex-direction:column; gap:10px}
-  .book .cover-img{background:#fff; border:1px solid var(--line); border-radius:8px; height:250px; display:grid; place-items:center; overflow:hidden; box-shadow:var(--shadow)}
+  .book .cover-img{background:#fdf6ec; border:1px solid var(--line); border-radius:8px; height:250px; display:grid; place-items:center; overflow:hidden; box-shadow:var(--shadow)}
   .book .cover-img img{width:100%; height:100%; object-fit:contain; padding:10px}
   .book h3{font-size:1.02rem; font-weight:700}
   .book .d{color:var(--muted); font-size:.9rem; flex:1}
   .book .row{display:flex; align-items:center; justify-content:space-between; gap:10px}
-  .book .price{font-family:"Outfit",sans-serif; font-weight:800; font-size:1.2rem}
-  .book .price small{display:block; font-family:"Public Sans",sans-serif; font-weight:600; font-size:.72rem; color:var(--muted)}
+  .book .price{font-family:"Sora",sans-serif; font-weight:800; font-size:1.25rem; color:var(--navy)}
+  .book .price small{display:block; font-family:"Inter",sans-serif; font-weight:600; font-size:.72rem; color:var(--muted)}
 
   /* ---------- Retailer sections ---------- */
   .bb-sec{background:#0046be; color:#fff}
@@ -194,7 +205,7 @@
   .retail-card{background:#fff; color:#122a3d; border-radius:12px; padding:20px; display:flex; flex-direction:column; gap:6px}
   .retail-card h3{font-size:1.05rem}
   .retail-card .spec{color:#4c6070; font-size:.9rem; flex:1}
-  .retail-card .price{font-family:"Outfit",sans-serif; font-weight:800; font-size:1.3rem}
+  .retail-card .price{font-family:"Sora",sans-serif; font-weight:800; font-size:1.3rem}
   .btn-bb{background:#ffe000; color:#003087}
   .btn-bb:hover{background:#ffea4d}
   .amz-sec{background:#131921; color:#fff}
@@ -205,7 +216,7 @@
   .disclosure{margin-top:22px; font-size:.86rem; color:#9fc3d8; max-width:760px}
 
   /* ---------- About page ---------- */
-  .about-sec{background:var(--surface); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .about-sec{background:linear-gradient(180deg,var(--tint-blue),var(--surface-2)); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
   .about-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:36px; align-items:start}
   @media (max-width:900px){ .about-grid{grid-template-columns:1fr} }
   .about-copy p{margin-bottom:14px; color:var(--ink)}
@@ -217,9 +228,9 @@
   .about-photo figcaption b{color:var(--ink)}
   .facts-table{width:100%; border-collapse:collapse; margin-top:20px; font-size:.97rem}
   .facts-table th,.facts-table td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); vertical-align:top}
-  .facts-table th{font-family:"Outfit",sans-serif; font-weight:700; width:38%; color:var(--muted); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em}
+  .facts-table th{font-family:"Sora",sans-serif; font-weight:700; width:38%; color:var(--muted); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em}
   .founder{background:var(--navy); color:#fff; border-radius:18px; padding:30px}
-  .founder .avatar{width:84px; height:84px; border-radius:50%; background:var(--teal); display:grid; place-items:center; font-family:"Outfit",sans-serif; font-weight:800; font-size:1.9rem; color:#fff; margin-bottom:16px; border:3px solid var(--amber)}
+  .founder .avatar{width:84px; height:84px; border-radius:50%; background:var(--teal); display:grid; place-items:center; font-family:"Sora",sans-serif; font-weight:800; font-size:1.9rem; color:#fff; margin-bottom:16px; border:3px solid var(--amber)}
   .founder h3{font-size:1.5rem; margin-bottom:2px}
   .founder .role{color:var(--teal-bright); font-weight:700; margin-bottom:14px}
   .founder p{color:#c6dae8; margin-bottom:12px; font-size:.98rem}
@@ -228,7 +239,7 @@
   .founder li b{color:#fff}
   .founder li span{color:#c6dae8}
   .why{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:36px}
-  .why-card{background:var(--bg); border:1px solid var(--line); border-radius:var(--radius); padding:22px}
+  .why-card{background:var(--surface); border-top:4px solid var(--amber); border:1px solid var(--line); border-radius:var(--radius); padding:22px}
   .why-card h3{font-size:1.05rem; margin-bottom:6px}
   .why-card p{color:var(--muted); font-size:.95rem}
 
@@ -237,19 +248,19 @@
   .team-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow)}
   .photo-slot{aspect-ratio:4/3; background:var(--surface-2); border-bottom:1px dashed var(--line); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--muted); text-align:center; padding:20px}
   .photo-slot svg{width:40px; height:40px; color:var(--teal)}
-  .photo-slot b{font-family:"Outfit",sans-serif; color:var(--ink); font-size:.98rem}
+  .photo-slot b{font-family:"Sora",sans-serif; color:var(--ink); font-size:.98rem}
   .photo-slot span{font-size:.86rem}
   .team-card .body{padding:18px 20px 20px}
   .team-card h3{font-size:1.08rem; margin-bottom:3px}
   .team-card .role{color:var(--teal); font-weight:700; font-size:.9rem; margin-bottom:6px}
   .team-card p{color:var(--muted); font-size:.93rem}
   .team-card .founder-photo{aspect-ratio:4/3; background:var(--navy); display:grid; place-items:center; color:#fff}
-  .team-card .founder-photo .avatar{width:92px; height:92px; border-radius:50%; background:var(--teal); display:grid; place-items:center; font-family:"Outfit",sans-serif; font-weight:800; font-size:2rem; border:3px solid var(--amber)}
+  .team-card .founder-photo .avatar{width:92px; height:92px; border-radius:50%; background:var(--teal); display:grid; place-items:center; font-family:"Sora",sans-serif; font-weight:800; font-size:2rem; border:3px solid var(--amber)}
 
   /* ---------- Build plan ---------- */
   .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:28px}
-  .step{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
-  .step .num{font-family:"Outfit",sans-serif; font-weight:800; font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); margin-bottom:8px}
+  .step{background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--teal-bright); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+  .step .num{font-family:"Sora",sans-serif; font-weight:800; font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); margin-bottom:8px}
   .step h3{font-size:1.15rem; margin-bottom:8px}
   .step p{color:var(--muted); font-size:.95rem}
   .step .status{display:inline-block; margin-top:12px; font-size:.8rem; font-weight:700; padding:5px 11px; border-radius:999px}
@@ -268,20 +279,20 @@
 
   /* ---------- FAQ ---------- */
   .faq-list{max-width:820px}
-  details.faq{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); margin-bottom:12px; padding:4px 22px}
-  details.faq summary{cursor:pointer; font-family:"Outfit",sans-serif; font-weight:700; font-size:1.05rem; padding:14px 0; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px}
+  details.faq{background:var(--surface); border-left:4px solid var(--teal-bright); border:1px solid var(--line); border-radius:var(--radius); margin-bottom:12px; padding:4px 22px}
+  details.faq summary{cursor:pointer; font-family:"Sora",sans-serif; font-weight:700; font-size:1.05rem; padding:14px 0; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px}
   details.faq summary::-webkit-details-marker{display:none}
   details.faq summary::after{content:"+"; font-size:1.4rem; color:var(--teal); font-weight:700}
   details.faq[open ] summary::after{content:"–"}
   details.faq p{color:var(--muted); padding:0 0 18px}
 
   /* ---------- Contact ---------- */
-  .contact-sec{background:var(--surface-2)}
+  .contact-sec{background:linear-gradient(135deg,var(--surface-2),var(--tint-blue))}
   .contact-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:32px; align-items:start}
   @media (max-width:900px){ .contact-grid{grid-template-columns:1fr} }
   .contact-info p{color:var(--muted); margin-bottom:16px}
   .contact-info .row{margin-bottom:18px}
-  .contact-info .row b{display:block; font-family:"Outfit",sans-serif; font-size:.82rem; letter-spacing:.1em; text-transform:uppercase; color:var(--teal); margin-bottom:3px}
+  .contact-info .row b{display:block; font-family:"Sora",sans-serif; font-size:.82rem; letter-spacing:.1em; text-transform:uppercase; color:var(--teal); margin-bottom:3px}
   .contact-info a{font-weight:700; font-size:1.08rem; word-break:break-all}
   form.quote{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:28px; box-shadow:var(--shadow)}
   form.quote label{display:block; font-weight:700; font-size:.92rem; margin:0 0 6px}
@@ -291,11 +302,17 @@
   .form-msg{display:none; margin-top:14px; background:#dcf2e9; color:#065f46; border-radius:10px; padding:12px 16px; font-weight:600}
   @media (prefers-color-scheme: dark){ .form-msg{background:#0d3b2e; color:#6ee7b7} }
 
-  footer.site{background:var(--navy); color:#b9cfda; padding:40px 0 30px}
+  @media (prefers-color-scheme: dark){
+    body{background:linear-gradient(180deg,#071623,#0a2438)}
+    .section-head h2,.cat-head h3,.co-head h4,.prod .price,.book .price{color:#eaf4f1}
+    .prod .imgwrap{background:#0e2c42}
+    .book .cover-img{background:#123047}
+  }
+  footer.site{background:linear-gradient(90deg,#07263f,var(--navy) 55%,#0b4f4a); color:#b9cfda; padding:40px 0 30px}
   footer.site .cols{display:flex; flex-wrap:wrap; gap:28px; justify-content:space-between}
   footer.site a{color:#e6f2f9; text-decoration:none; font-weight:600}
   footer.site a:hover{text-decoration:underline}
-  footer.site .brandline{font-family:"Outfit",sans-serif; font-weight:800; color:#fff; font-size:1.15rem}
+  footer.site .brandline{font-family:"Sora",sans-serif; font-weight:800; color:#fff; font-size:1.15rem}
   footer.site nav{display:flex; flex-wrap:wrap; gap:6px 18px}
   footer.site nav a{display:inline-flex; align-items:center; min-height:36px}
   .fineprint{margin-top:26px; padding-top:18px; border-top:1px solid rgba(255,255,255,.15); font-size:.88rem; display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between}
