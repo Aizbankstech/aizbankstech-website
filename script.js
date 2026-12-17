@@ -126,7 +126,8 @@ var sections = [
   { id: "network", short: "Network Accessories", title: "4 · Network Accessories", blurb: "Cabling and Wi-Fi adapters for home and office networks." },
   { id: "gadgets", short: "Home Tech Gadgets", title: "5 · Home Tech Gadgets", blurb: "Smart speakers, streaming, earbuds and trackers for around the home." },
   { id: "recommended", short: "Recommended Tech", title: "6 · Recommended Tech", blurb: "Chargers and cables we use ourselves and recommend." },
-  { id: "ebooks", short: "Digital Ebooks", title: "7 · Digital Ebooks", blurb: "" }
+    { id: "tools", short: "Tools", title: "7 · Tools", blurb: "Professional electrical and network testing, crimping and cutting tools." },
+{ id: "ebooks", short: "Digital Ebooks", title: "8· Digital Ebooks", blurb: "" }
 ];
 
 // Find a section's short name from its id
@@ -239,6 +240,12 @@ var products = [
   { n: "Anker USB-C to USB-C Cable 1m", sec: "recommended", grp: "", price: 21.59, i: "plug", spec: "1m · USB-C to USB-C", d: "Durable braided-style charging and data cable for USB-C devices, supporting fast charging and high-speed data transfer. 1 metre length for everyday use." },
   { n: "LOGiiX Flat Flex Pro (15cm) 240W USB-C to USB-C", sec: "recommended", grp: "", price: 32.40, img: "images/rec-logiix-usbc-usbc.png", spec: "15cm · 240W · USB-C 4.0 · 40Gbps · 8K HDR", d: "A 15cm (0.5ft) flat USB-C to USB-C cable with up to 40Gbps data transfer, 8K HDR at 60Hz, and up to 240W USB PD fast charging." },
   { n: "LOGiiX Flat Flex Pro (15cm) USB-A to USB-C", sec: "recommended", grp: "", price: 23.99, img: "images/rec-logiix-usba-usbc.png", spec: "15cm · USB 3.2 Gen 2 · 10Gbps", d: "A 15cm (0.5ft) USB-A to USB-C flat cable with up to 10Gbps data transfer and a flat, tangle-resistant design." },
+
+// ----- Section 7: Tools -----
+{ n: "Klein Tools MM325 Manual-Ranging Digital Multimeter", sec: "tools", grp: "", price: 53.99, img: "https://media.kleintools.io/images/resized/100x100/klein/mm325_b.jpg", spec: "600V AC/DC · 10A · 2MΩ · CAT III", d: "Manual-ranging digital multimeter with continuity and diode testing, True RMS and a backlit display." },
+{ n: "Milwaukee 48-22-3074 Ratcheting Pass-Through Crimper & Stripper", sec: "tools", grp: "", price: 68.39, img: "https://images.homedepot.ca/productimages/p_1001866075.jpg", spec: "RJ22 · RJ11 · RJ45 pass-through", d: "Ratcheting pass-through crimper and stripper with built-in cutter for network cable work." },
+{ n: "Klein Tools VDV526-200 LAN Scout Jr. 2", sec: "tools", grp: "", price: 92.39, img: "https://media.kleintools.io/images/resized/100x100/klein/vdv526200.jpg", spec: "CAT5e · CAT6 · CAT6A · wiremap · tone", d: "LAN tester with wiremap testing, fault detection, tone generator and remote." },
+{ n: "Commercial Electric CE180406 8 in. Diagonal Pliers", sec: "tools", grp: "", price: 17.98, img: "https://images.homedepot.ca/productimages/p_1001633952.jpg", spec: "8 in. · short jaws · high leverage · tether hole", d: "Diagonal cutting pliers with short jaws for close cutting and a high-leverage design." },
 
   // ----- Section 8: Digital Ebooks (shown in the Ebooks section below) -----
   { n: "CCTV Business Starter Bundle", sec: "ebooks", grp: "", price: 69.00, img: "images/book-cctv-business.jpg", spec: "Digital ebook bundle", d: "A digital bundle to help start a CCTV installation business in Canada — a 45-page ebook, templates and five printable field sheets for site surveys, quotes and handover." },
